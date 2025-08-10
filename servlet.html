@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Pocket Star</title>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+</head>
+<body>
+<h2>EMPLOYEE FORM</h2>
+<div style="width: 50%; margin-left: 100px;">
+		<form action="EmpServ" method="post">
+			<input type="text" class="form-control" placeholder="Enter Employee Id" name="cid">
+			<input type="text" class="form-control" placeholder="Enter Employee Name" name="cname">
+			CHOOSE DESIGNATION <select class="custom-select" name="cdesig">
+				<option value="MANAGER">MANAGER</option>
+				<option value="ANALYTIC">ANALYTIC</option>
+				<option value="CLARK">CLERK</option>
+			</select>
+				
+			CHOOSE DEPARTMENT <select class="custom-select" name="cdept">
+				<option value="MKTG">MARKETING</option>
+				<option value="IT">IT</option>
+				<option value="HR">HR</option>
+			</select>
+			<input type="submit" class="btn btn-outline-primary" value="SAVE">
+		</form>
+		</div>
+</body>
+</html>
